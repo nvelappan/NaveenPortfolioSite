@@ -7,6 +7,8 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 */
 
+
+
 @-moz-keyframes spinner {
 	0% {
 		-moz-transform: rotate(0deg);
@@ -2062,4 +2064,30 @@ input, select, textarea {
     height: 100%;
     object-fit: cover;
     background-color: #000;
+}
+
+.navbar {
+    background-color: #252525;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: rgb(252, 164, 183);
+    background-color: #3b3035;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid rgb(252, 164, 183);
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: rgb(252, 164, 183);
+    color: #252525;
 }
