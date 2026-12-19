@@ -40,19 +40,19 @@ main {
 }
 
 .navbar a {
-    color: rgb(252, 164, 183);
-    background-color: #640c58;
+    color: rgb(255, 255, 255);
+    background-color: #3a3a3a;
     font-size: 30px;
     text-decoration: none;
     font-weight: bold;
-    border: 2px solid rgb(255, 181, 249);
+    border: 2px solid rgb(255, 255, 255);
     padding: 8px 15px;
     border-radius: 6px;
     transition: all 0.2s ease;
 }
 
 .navbar a:hover {
-    background-color: rgb(252, 164, 183);
+    background-color: rgb(255, 255, 255);
     color: #252525;
 }
 
